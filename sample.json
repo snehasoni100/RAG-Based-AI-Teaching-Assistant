@@ -1,0 +1,185 @@
+{'text': ' Hi, so I am Sneha and I will start teaching SQL today. So first is wh
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                               hat is SQL? SQL is a structured query programming language which help us to connect with the databases. Okay, so this is about SQL and we will be also learning about MySQL. So what is the difference between SQL and MySQL? SQL is a programming language which used to connect us with the databases while MySQL is a database management system that stores the data in the form of tables and structures. So it has tables and a table schema in which we have rows and columns. Okay, thank you. We will continue in the next one.',
+                                                                                'segments': [
+        {'id': 0, 'seek': 0, 'start': 0.0, 'end': 8.48, 'text': ' Hi, so I am Sneha and I will start teaching SQL today. So first is what is SQL? SQL is a', 'tokens': [
+                50364,
+                2421,
+                11,
+                370,
+                286,
+                669,
+                41336,
+                1641,
+                293,
+                286,
+                486,
+                722,
+                4571,
+                19200,
+                965,
+                13,
+                407,
+                700,
+                307,
+                437,
+                307,
+                19200,
+                30,
+                19200,
+                307,
+                257,
+                50788
+            ], 'temperature': 0.0, 'avg_logprob': -0.34827864170074463, 'compression_ratio': 1.5736040609137056, 'no_speech_prob': 0.5255206227302551
+        },
+        {'id': 1, 'seek': 0, 'start': 8.48, 'end': 13.040000000000001, 'text': ' structured query programming language which help us to connect with the', 'tokens': [
+                50788,
+                18519,
+                14581,
+                9410,
+                2856,
+                597,
+                854,
+                505,
+                281,
+                1745,
+                365,
+                264,
+                51016
+            ], 'temperature': 0.0, 'avg_logprob': -0.34827864170074463, 'compression_ratio': 1.5736040609137056, 'no_speech_prob': 0.5255206227302551
+        },
+        {'id': 2, 'seek': 0, 'start': 13.040000000000001, 'end': 20.84, 'text': ' databases. Okay, so this is about SQL and we will be also learning about MySQL.', 'tokens': [
+                51016,
+                22380,
+                13,
+                1033,
+                11,
+                370,
+                341,
+                307,
+                466,
+                19200,
+                293,
+                321,
+                486,
+                312,
+                611,
+                2539,
+                466,
+                1222,
+                39934,
+                13,
+                51406
+            ], 'temperature': 0.0, 'avg_logprob': -0.34827864170074463, 'compression_ratio': 1.5736040609137056, 'no_speech_prob': 0.5255206227302551
+        },
+        {'id': 3, 'seek': 0, 'start': 20.84, 'end': 25.72, 'text': ' So what is the difference between SQL and MySQL? SQL is a programming', 'tokens': [
+                51406,
+                407,
+                437,
+                307,
+                264,
+                2649,
+                1296,
+                19200,
+                293,
+                1222,
+                39934,
+                30,
+                19200,
+                307,
+                257,
+                9410,
+                51650
+            ], 'temperature': 0.0, 'avg_logprob': -0.34827864170074463, 'compression_ratio': 1.5736040609137056, 'no_speech_prob': 0.5255206227302551
+        },
+        {'id': 4, 'seek': 2572, 'start': 25.72, 'end': 31.24, 'text': ' language which used to connect us with the databases while MySQL is a', 'tokens': [
+                50364,
+                2856,
+                597,
+                1143,
+                281,
+                1745,
+                505,
+                365,
+                264,
+                22380,
+                1339,
+                1222,
+                39934,
+                307,
+                257,
+                50640
+            ], 'temperature': 0.0, 'avg_logprob': -0.28481469225527634, 'compression_ratio': 1.5738636363636365, 'no_speech_prob': 0.03065311722457409
+        },
+        {'id': 5, 'seek': 2572, 'start': 31.24, 'end': 37.6, 'text': ' database management system that stores the data in the form of tables and', 'tokens': [
+                50640,
+                8149,
+                4592,
+                1185,
+                300,
+                9512,
+                264,
+                1412,
+                294,
+                264,
+                1254,
+                295,
+                8020,
+                293,
+                50958
+            ], 'temperature': 0.0, 'avg_logprob': -0.28481469225527634, 'compression_ratio': 1.5738636363636365, 'no_speech_prob': 0.03065311722457409
+        },
+        {'id': 6, 'seek': 2572, 'start': 37.6, 'end': 45.519999999999996, 'text': ' structures. So it has tables and a table schema in which we have rows and columns.', 'tokens': [
+                50958,
+                9227,
+                13,
+                407,
+                309,
+                575,
+                8020,
+                293,
+                257,
+                3199,
+                34078,
+                294,
+                597,
+                321,
+                362,
+                13241,
+                293,
+                13766,
+                13,
+                51354
+            ], 'temperature': 0.0, 'avg_logprob': -0.28481469225527634, 'compression_ratio': 1.5738636363636365, 'no_speech_prob': 0.03065311722457409
+        },
+        {'id': 7, 'seek': 2572, 'start': 45.519999999999996, 'end': 51.239999999999995, 'text': ' Okay, thank you. We will continue in the next one.', 'tokens': [
+                51354,
+                1033,
+                11,
+                1309,
+                291,
+                13,
+                492,
+                486,
+                2354,
+                294,
+                264,
+                958,
+                472,
+                13,
+                51640
+            ], 'temperature': 0.0, 'avg_logprob': -0.28481469225527634, 'compression_ratio': 1.5738636363636365, 'no_speech_prob': 0.03065311722457409
+        }
+    ], 'language': 'hi'
+}

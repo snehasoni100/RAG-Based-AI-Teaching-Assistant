@@ -1,0 +1,7 @@
+You're interested in learning about the Where Clause. The Where Clause is actually covered in Video 2 of our SQL tutorial series.
+
+In this video (Video 2), starting from timestamp 0 seconds, Sneha explains the basics of SQL and introduces the Where Clause, which allows you to filter rows based on specific conditions.
+
+At around 6:32 seconds into the video, Sneha specifically talks about the Where Clause, explaining its syntax, usage, and how it can be used in conjunction with other clauses like SELECT, FROM, and WHERE.
+
+If you're interested in learning more about the Where Clause or need further clarification, I recommend watching Video 2.
